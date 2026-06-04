@@ -17,4 +17,4 @@ Render delegation separates **State & Logic** from **UI & Presentation**.
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/your-username/render-delegation-react-component-sample.git](https://github.com/your-username/render-delegation-react-component-sample.git)
+   git clone [https://github.com/boutsoniya/render-delegation-react-component-sample.git](https://github.com/boutsoniya/render-delegation-react-component-sample.git)
